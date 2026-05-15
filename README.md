@@ -1,5 +1,5 @@
-# SC4001 — Flowers 102 Classification
-## Project F: Oxford Flowers 102 | Group Project
+# Flowers 102 Classification
+## Project F: Oxford Flowers 102 
 
 ---
 
